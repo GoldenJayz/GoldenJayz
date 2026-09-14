@@ -5,7 +5,7 @@
 
 # About me
 <p>
-  🏫 Sophomore @ Roger Williams University | Studying Entrepreneurship and Finance
+  🏫 Junior @ Roger Williams University | Studying Entrepreneurship and Finance
   
   👨‍💻 Primarily I develop Cross-Platform Apps and Websites
   
