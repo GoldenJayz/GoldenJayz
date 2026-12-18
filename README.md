@@ -1,6 +1,6 @@
 # 🌟 Jaden D. 🌟
 
-<h3 align=""><i>"Life is short, do not spend too much time worrying or holding a grudge"</i></h3>
+<h3 align=""><i>A self-taught hobbyist programmer, been coding for 9 years.</i></h3>
 
 
 # About me
